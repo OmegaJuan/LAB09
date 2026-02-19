@@ -1,0 +1,13 @@
+<h1>Book Management</h1>
+
+<form action="/books" method="POST">
+  <input type="text" name="bookName" placeholder="Book name" required />
+  <button type="submit">Add Book</button>
+</form>
+
+<form action="/books/search" method="GET">
+  <input type="text" name="name" placeholder="Search books" />
+  <button type="submit">Search</button>
+</form>
+
+<a href="/books">View All Books</a>
